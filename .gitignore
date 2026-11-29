@@ -1,0 +1,3 @@
+# build output and the downloaded compiler (build.ps1)
+out/
+.tools/

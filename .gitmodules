@@ -8,3 +8,7 @@
 [submodule "wing32"]
 	path = wing32
 	url = https://github.com/moranms/wing32.git
+[submodule "ogg-winmm"]
+	path = ogg-winmm
+	url = https://github.com/moranms/ogg-winmm.git
+	branch = homm2
