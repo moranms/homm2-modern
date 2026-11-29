@@ -61,9 +61,12 @@ Copy into the game folder (e.g. `C:\GOG Games\HoMM 2 Gold`), on every PC:
 
 The game has a window mode of its own, but it doesn't use DirectDraw there,
 so **cnc-ddraw, and all of its fixes, only take effect when HoMM2 runs in
-full-screen mode.** Set the game to full screen. cnc-ddraw then takes over
-its display, and `ddraw.ini` decides whether you get a window or a full
-screen, the scaling, and the other options.
+full-screen mode.** In its own window mode, press **F4**: the game switches
+to full-screen mode, cnc-ddraw takes over the display, and from then on F4
+belongs to cnc-ddraw. With the settings below, F4 then switches between
+cnc-ddraw's window and full screen, and you never get back to the game's own
+window mode. `ddraw.ini` decides the window or full-screen look, the scaling,
+and the other options.
 
 ### `ddraw.ini` (cnc-ddraw)
 
@@ -98,7 +101,7 @@ heroes2_hack=true
 
 | Setting | What it does |
 |---|---|
-| `keytogglefullscreen2=0x73` | **F4** switches between a window and full screen (`0x73` is the F4 key code). Alt+Enter does the same |
+| `keytogglefullscreen2=0x73` | once cnc-ddraw has the display, **F4** switches between its window and full screen (`0x73` is the F4 key code), the same key the game itself uses. Alt+Enter does the same |
 | `toggle_borderless=true` | that switch goes to a borderless full-screen window rather than exclusive full screen, so Alt+Tab and other windows keep working |
 | `windowed=true`, `fullscreen=false` | start in a window. For starting full screen (borderless): `fullscreen=true` with `windowed=true` |
 | `renderer=direct3d9` | draw with Direct3D 9 |
