@@ -89,7 +89,6 @@ d3d9_filter=0
 maxfps=-1
 vsync=false
 singlecpu=true
-adjmouse=true
 
 ; Heroes of Might and Magic II
 [HEROES2W]
@@ -109,7 +108,7 @@ heroes2_hack=true
 | `boxing=true` with `d3d9_filter=0` | sharp pixels: scale by whole numbers only, with black borders, no smoothing. **Or** `maintas=true` with `d3d9_filter=1`: fill the window keeping the 4:3 shape, smoothed. Use one pair, not both |
 | `maxfps=-1`, `vsync=false` | draw at the screen's refresh rate, without vsync's input lag |
 | `singlecpu=true` | keep the game on one CPU core, which avoids freezes in old games |
-| `adjmouse=true` | scale the mouse speed with the window size |
+| `adjmouse=true` (under `[HEROES2W]`) | scale the mouse speed with the window size |
 | `game_handles_close=true` | closing the window goes through the game's own exit |
 | `heroes2_hack=true` | the HoMM2 fixes in this fork: the colour cursor no longer disappears, and the adventure-map border is no longer overwritten while a hero moves |
 
