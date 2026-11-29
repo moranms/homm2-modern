@@ -1,0 +1,10 @@
+[submodule "dpwebsp"]
+	path = dpwebsp
+	url = https://github.com/moranms/dpwebsp.git
+[submodule "cnc-ddraw"]
+	path = cnc-ddraw
+	url = https://github.com/moranms/cnc-ddraw.git
+	branch = heroes2-hack
+[submodule "wing32"]
+	path = wing32
+	url = https://github.com/moranms/wing32.git
